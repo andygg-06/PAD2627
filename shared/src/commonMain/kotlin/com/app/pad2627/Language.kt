@@ -8,5 +8,5 @@ fun AppLanguage.tag() = when (this) {
     AppLanguage.ES -> "es"
     AppLanguage.EN -> "en"
     AppLanguage.FR -> "fr"
-    AppLanguage.IT -> "it"
+    AppLanguage.DE -> "de"
 }

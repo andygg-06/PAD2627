@@ -9,5 +9,5 @@ fun AppLanguage.label(): StringResource = when (this) {
     AppLanguage.EN -> Res.string.language_en
     AppLanguage.ES -> Res.string.language_es
     AppLanguage.FR -> Res.string.language_fr
-    AppLanguage.IT -> Res.string.language_it
+    AppLanguage.DE -> Res.string.language_de
 }
