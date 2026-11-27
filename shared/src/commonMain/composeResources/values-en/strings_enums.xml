@@ -22,6 +22,8 @@
     <!-- AppLanguage.kt -->
     <string name="language_en">English</string>
     <string name="language_es">Español</string>
+    <string name="language_fr">Français</string>
+    <string name="language_it">Italiana</string>
 
     <!-- AppTheme.kt -->
     <string name="theme_dark">Dark theme</string>

@@ -16,7 +16,7 @@ import kotlinx.serialization.Serializable
 data class User(
     var id: String, // se asigna un ID aleatorio, no se puede cambiar
     var email: String, // no se puede cambiar
-    val rol: Rol = Rol.CLIENTE, // rol del usuario
+    val rol: Rol = Rol.CLIENT, // rol del usuario
     val joinDate: Long, // fecha de registro
 
     val basicInfo: UserBasicInfo,
